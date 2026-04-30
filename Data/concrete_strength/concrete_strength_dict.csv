@@ -1,0 +1,10 @@
+name,f_nl,actual_value,target
+Cement,cement component in kg per m3 mixture,,F
+Blast Furnace Slag,blast furnace slag component in kg per m3 mixture,,F
+Fly Ash,fly ash component in kg per m3 mixture,,F
+Water,water component in kg per m3 mixture,,F
+Superplasticizer,superplasticizer component in kg per m3 mixture,,F
+Coarse Aggregate,coarse aggregate component in kg per m3 mixture,,F
+Fine Aggregate,fine aggregate component in kg per m3 mixture,,F
+Age,age in days,,F
+Concrete compressive strength,concrete compressive strength in MPa,,T

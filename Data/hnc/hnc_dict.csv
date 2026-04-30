@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+biop_rt,duration between biopsy and start of radiotherapy in days,,F
+age,age of the patient in years,,F
+pack_years,tobacco pack years (packs per day times years smoked),,F
+rt_dur,radiation therapy duration in days,,F
+charlson_total,total charlson comorbidity index score,,F
+number_of_fractions,number of radiotherapy fractions,,F
+dose_total,prescription dose of radiotherapy in gy,,F
+n_1.0,has N stage N1,,F
+hpv_status_1.0,has HPV positive status,,F
+primary_site___3,has primary tumor in oropharynx (base of tongue),,F
+hpv_status_2.0,has HPV negative status,,F
+smoking_history_2.0,is a former smoker,,F
+sex,gender of the patient,,F
+smoking_history_1.0,is a never smoker,,F
+t_1.0,has T stage Tis,,F
+target,have head and neck cancer recurrence,,T

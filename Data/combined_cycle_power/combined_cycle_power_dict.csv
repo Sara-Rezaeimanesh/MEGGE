@@ -1,0 +1,6 @@
+name,f_nl,actual_value,target
+AT,ambient temperature in degrees Celsius,,F
+V,exhaust vacuum in cm Hg,,F
+AP,ambient pressure in milibar,,F
+RH,relative humidity in percent,,F
+PE,net hourly electrical energy output in MW,,T

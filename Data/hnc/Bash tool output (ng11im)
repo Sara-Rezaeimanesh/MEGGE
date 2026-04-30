@@ -1,0 +1,102 @@
+blood
+AUC_total: 0.7547
+Split 1 (shift on recency_extreme_10_90): AUC_full=0.7547, AUC_ood_on_full=0.5789, Diff=0.1758
+Split 2 (shift on monetary_moderate_20_80): AUC_full=0.7547, AUC_ood_on_full=0.6830, Diff=0.0717
+Split 3 (shift on time_tail_0_50): AUC_full=0.7547, AUC_ood_on_full=0.7100, Diff=0.0447
+Average: AUC_full=0.7547, AUC_ood_on_full=0.6573, Diff=0.0974
+
+bank
+AUC_total: 0.8880
+Split 1 (shift on duration_extreme_10_90): AUC_full=0.8880, AUC_ood_on_full=0.5079, Diff=0.3801
+Split 2 (shift on balance_extreme_5_95): AUC_full=0.8880, AUC_ood_on_full=0.7414, Diff=0.1466
+Split 3 (shift on pdays_moderate_20_80): AUC_full=0.8880, AUC_ood_on_full=0.8639, Diff=0.0241
+Split 4 (shift on previous_tail_0_50): AUC_full=0.8880, AUC_ood_on_full=0.8639, Diff=0.0241
+Average: AUC_full=0.8880, AUC_ood_on_full=0.7443, Diff=0.1437
+
+calhousing
+MSE_total: 4832121166.9575
+Split 1 (shift on median_income_extreme_10_90): MSE_full=4832121166.9575, MSE_ood_on_full=26950208280.0521, Diff=22118087113.0946
+Split 2 (shift on housing_median_age_extreme_5_95): MSE_full=4832121166.9575, MSE_ood_on_full=5307867134.5681, Diff=475745967.6106
+Split 3 (shift on total_rooms_moderate_20_80): MSE_full=4832121166.9575, MSE_ood_on_full=6592943779.9177, Diff=1760822612.9602
+Split 4 (shift on total_bedrooms_tail_0_50): MSE_full=4832121166.9575, MSE_ood_on_full=6887554971.5093, Diff=2055433804.5518
+Average: MSE_full=4832121166.9575, MSE_ood_on_full=11434643541.5118, Diff=6602522374.5543
+
+car
+AUC_total: 0.9938
+Split 1 (shift on buying_1_extreme_10_90): AUC_full=0.9938, AUC_ood_on_full=0.9798, Diff=0.0141
+Split 2 (shift on buying_2_extreme_5_95): AUC_full=0.9938, AUC_ood_on_full=0.9873, Diff=0.0065
+Split 3 (shift on buying_3_moderate_20_80): AUC_full=0.9938, AUC_ood_on_full=0.9787, Diff=0.0151
+Split 4 (shift on buying_4_tail_0_50): AUC_full=0.9938, AUC_ood_on_full=0.9495, Diff=0.0443
+Average: AUC_full=0.9938, AUC_ood_on_full=0.9738, Diff=0.0200
+Saved worst split (buying_4_tail_0_50) to car_train_v2.csv and car_test_v2.csv
+
+creditg
+AUC_total: 0.7859
+Split 1 (shift on duration_extreme_10_90): AUC_full=0.7859, AUC_ood_on_full=0.7466, Diff=0.0393
+Split 2 (shift on credit_amount_extreme_5_95): AUC_full=0.7859, AUC_ood_on_full=0.7104, Diff=0.0756
+Split 3 (shift on installment_commitment_moderate_20_80): AUC_full=0.7859, AUC_ood_on_full=0.7605, Diff=0.0254
+Split 4 (shift on checking_status_1_tail_0_50): AUC_full=0.7859, AUC_ood_on_full=0.7527, Diff=0.0333
+Average: AUC_full=0.7859, AUC_ood_on_full=0.7425, Diff=0.0434
+
+diabetes
+AUC_total: 0.8394
+Split 1 (shift on Pregnancies_extreme_10_90): AUC_full=0.8394, AUC_ood_on_full=0.8126, Diff=0.0268
+Split 2 (shift on BloodPressure_moderate_20_80): AUC_full=0.8394, AUC_ood_on_full=0.8260, Diff=0.0134
+Split 3 (shift on SkinThickness_tail_0_50): AUC_full=0.8394, AUC_ood_on_full=0.8212, Diff=0.0182
+Average: AUC_full=0.8394, AUC_ood_on_full=0.8199, Diff=0.0195
+
+heart
+AUC_total: 0.9327
+Split 1 (shift on Age_extreme_10_90): AUC_full=0.9327, AUC_ood_on_full=0.9209, Diff=0.0118
+Split 2 (shift on Sex_extreme_5_95): AUC_full=0.9327, AUC_ood_on_full=0.9246, Diff=0.0080
+Split 3 (shift on RestingBP_moderate_20_80): AUC_full=0.9327, AUC_ood_on_full=0.9257, Diff=0.0069
+Split 4 (shift on Cholesterol_tail_0_50): AUC_full=0.9327, AUC_ood_on_full=0.9011, Diff=0.0316
+Average: AUC_full=0.9327, AUC_ood_on_full=0.9181, Diff=0.0146
+
+hnc
+AUC_total: 0.8371
+Split 1 (shift on age_extreme_10_90): AUC_full=0.8371, AUC_ood_on_full=0.6796, Diff=0.1575
+Split 2 (shift on sex_moderate_20_80): AUC_full=0.8371, AUC_ood_on_full=0.6119, Diff=0.2252
+Split 3 (shift on charlson_total_tail_0_50): AUC_full=0.8371, AUC_ood_on_full=0.7493, Diff=0.0878
+Average: AUC_full=0.8371, AUC_ood_on_full=0.6803, Diff=0.1568
+Saved worst split (sex_moderate_20_80) to hnc_train_v2.csv and hnc_test_v2.csv
+
+income
+AUC_total: 0.9081
+Split 1 (shift on age_extreme_10_90): AUC_full=0.9081, AUC_ood_on_full=0.8215, Diff=0.0866
+Split 2 (shift on education_num_extreme_5_95): AUC_full=0.9081, AUC_ood_on_full=0.7807, Diff=0.1274
+Split 3 (shift on capital_gain_moderate_20_80): AUC_full=0.9081, AUC_ood_on_full=0.8835, Diff=0.0246
+Split 4 (shift on capital_loss_tail_0_50): AUC_full=0.9081, AUC_ood_on_full=0.9052, Diff=0.0029
+Average: AUC_full=0.9081, AUC_ood_on_full=0.8477, Diff=0.0604
+
+jungle
+AUC_total: 0.8102
+Split 1 (shift on white_piece0_strength_extreme_10_90): AUC_full=0.8102, AUC_ood_on_full=0.7159, Diff=0.0943
+Split 2 (shift on white_piece0_file_extreme_5_95): AUC_full=0.8102, AUC_ood_on_full=0.7717, Diff=0.0385
+Split 3 (shift on white_piece0_rank_moderate_20_80): AUC_full=0.8102, AUC_ood_on_full=0.7680, Diff=0.0422
+Split 4 (shift on black_piece0_strength_tail_0_50): AUC_full=0.8102, AUC_ood_on_full=0.7121, Diff=0.0980
+Average: AUC_full=0.8102, AUC_ood_on_full=0.7419, Diff=0.0682
+Saved worst split (black_piece0_strength_tail_0_50) to jungle_train_v2.csv and jungle_test_v2.csv
+
+liver
+AUC_total: 0.7678
+Split 1 (shift on age_extreme_10_90): AUC_full=0.7678, AUC_ood_on_full=0.7471, Diff=0.0206
+Split 2 (shift on gender_extreme_5_95): AUC_full=0.7678, AUC_ood_on_full=0.7496, Diff=0.0181
+Split 3 (shift on tb_moderate_20_80): AUC_full=0.7678, AUC_ood_on_full=0.6861, Diff=0.0816
+Split 4 (shift on db_tail_0_50): AUC_full=0.7678, AUC_ood_on_full=0.7455, Diff=0.0223
+Average: AUC_full=0.7678, AUC_ood_on_full=0.7321, Diff=0.0357
+
+occupancy
+AUC_total: 0.9962
+Split 1 (shift on temperature_extreme_10_90): AUC_full=0.9962, AUC_ood_on_full=0.9856, Diff=0.0105
+Split 2 (shift on humidity_extreme_5_95): AUC_full=0.9962, AUC_ood_on_full=0.9851, Diff=0.0111
+Skipping split 3 (light_moderate_20_80): insufficient class diversity (train: 1, test: 2)
+Split 4 (shift on co2_tail_0_50): AUC_full=0.9962, AUC_ood_on_full=0.9750, Diff=0.0212
+Average: AUC_full=0.9962, AUC_ood_on_full=0.9819, Diff=0.0143
+
+pima
+AUC_total: 0.8394
+Split 1 (shift on pregnancies_extreme_10_90): AUC_full=0.8394, AUC_ood_on_full=0.8126, Diff=0.0268
+Split 2 (shift on blood_pressure_moderate_20_80): AUC_full=0.8394, AUC_ood_on_full=0.8260, Diff=0.0134
+Split 3 (shift on skin_thickness_tail_0_50): AUC_full=0.8394, AUC_ood_on_full=0.8212, Diff=0.0182
+Average: AUC_full=0.8394, AUC_ood_on_full=0.8199, Diff=0.0195

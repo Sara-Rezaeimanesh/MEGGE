@@ -1,0 +1,18 @@
+name,f_nl,actual_value,target
+BI-RADS,BI-RADS assessment score,,F
+Age,patient age in years,,F
+Shape_1.0,mass shape being round,1.0,F
+Shape_2.0,mass shape being oval,2.0,F
+Shape_3.0,mass shape being lobular,3.0,F
+Shape_4.0,mass shape being irregular,4.0,F
+Margin_1.0,mass margin being circumscribed,1.0,F
+Margin_2.0,mass margin being microlobulated,2.0,F
+Margin_3.0,mass margin being obscured,3.0,F
+Margin_4.0,mass margin being ill-defined,4.0,F
+Margin_5.0,mass margin being spiculated,5.0,F
+Density_1.0,mass density being high,1.0,F
+Density_2.0,mass density being iso,2.0,F
+Density_3.0,mass density being low,3.0,F
+Density_4.0,mass density being fat-containing,4.0,F
+Severity_0,mass being benign,0.0,T
+Severity_1,mass being malignant,1.0,F

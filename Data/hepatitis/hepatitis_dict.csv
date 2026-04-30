@@ -1,0 +1,18 @@
+name,f_nl,actual_value,target
+Age,age in years,,F
+Bilirubin,bilirubin level,,F
+Alk Phosphate,alkaline phosphatase level,,F
+Sgot,SGOT level,,F
+Albumin,albumin level,,F
+Protime,prothrombin time,,F
+Malaise_1,person having malaise,1.0,F
+Malaise_2,person not having malaise,2.0,F
+Liver Firm_2,liver not being firm,2.0,F
+Spleen Palpable_1,spleen being palpable,1.0,F
+Spiders_1,person having spiders,1.0,F
+Spiders_2,person not having spiders,2.0,F
+Ascites_1,person having ascites,1.0,F
+Ascites_2,person not having ascites,2.0,F
+Varices_1,person having varices,1.0,F
+Class_2,patient survival,2.0,T
+Class_1,patient death,1.0,F

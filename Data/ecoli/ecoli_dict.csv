@@ -1,0 +1,16 @@
+name,f_nl,actual_value,target
+mcg,McGeoch's method signal sequence recognition score,,F
+gvh,von Heijne's method signal sequence recognition score,,F
+lip,von Heijne's Signal Peptidase II consensus sequence score,,F
+chg,presence of charge on N-terminus,1,F
+aac,discriminant analysis score of amino acid content,,F
+alm1,ALOM membrane spanning region prediction score,,F
+alm2,ALOM score after excluding signal regions,,F
+class_cp,protein localization being cytoplasm,cp,T
+class_im,protein localization being inner membrane without signal sequence,im,T
+class_imL,protein localization being inner membrane lipoprotein,imL,T
+class_imS,protein localization being inner membrane cleavable signal sequence,imS,T
+class_imU,protein localization being inner membrane uncleavable signal sequence,imU,T
+class_om,protein localization being outer membrane,om,T
+class_omL,protein localization being outer membrane lipoprotein,omL,T
+class_pp,protein localization being perisplasm,pp,T

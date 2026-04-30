@@ -1,0 +1,12 @@
+name,f_nl,actual_value,target
+Clump_thickness,clump thickness (1-10),,F
+Uniformity_of_cell_size,uniformity of cell size (1-10),,F
+Uniformity_of_cell_shape,uniformity of cell shape (1-10),,F
+Marginal_adhesion,marginal adhesion (1-10),,F
+Single_epithelial_cell_size,single epithelial cell size (1-10),,F
+Bare_nuclei,bare nuclei (1-10),,F
+Bland_chromatin,bland chromatin (1-10),,F
+Normal_nucleoli,normal nucleoli (1-10),,F
+Mitoses,mitoses (1-10),,F
+Class_2,tumor being benign,2,T
+Class_4,tumor being malignant,4,T

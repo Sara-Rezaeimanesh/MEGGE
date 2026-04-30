@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+Attribute2,duration in months,,F
+Attribute5,credit amount in DM,,F
+Attribute8,installment rate as percentage of disposable income,,F
+Attribute11,present residence duration in years,,F
+Attribute13,age in years,,F
+Attribute16,number of existing credits at this bank,,F
+Attribute1_A11,checking account status being less than 0 DM,A11,F
+Attribute1_A12,checking account status being 0 to less than 200 DM,A12,F
+Attribute1_A14,checking account being nonexistent,A14,F
+Attribute3_A34,credit history being critical account or other credits existing not at this bank,A34,F
+Attribute4_A40,loan purpose being new car,A40,F
+Attribute6_A61,savings account being less than 100 DM,A61,F
+Attribute9_A93,personal status being male single,A93,F
+Attribute12_A121,property being real estate,A121,F
+Attribute15_A152,housing being own,A152,F
+class,good credit risk,1,T

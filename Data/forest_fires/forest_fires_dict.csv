@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+X,x-axis spatial coordinate in park map,,F
+Y,y-axis spatial coordinate in park map,,F
+FFMC,FFMC index from FWI system,,F
+DMC,DMC index from FWI system,,F
+DC,DC index from FWI system,,F
+ISI,ISI index from FWI system,,F
+temp,temperature in Celsius degrees,,F
+RH,relative humidity in percent,,F
+wind,wind speed in km/h,,F
+month_aug,month being August,aug,F
+month_jul,month being July,jul,F
+month_sep,month being September,sep,F
+day_mon,day being Monday,mon,F
+day_sat,day being Saturday,sat,F
+day_thu,day being Thursday,thu,F
+area,burned area of forest in hectares,,T

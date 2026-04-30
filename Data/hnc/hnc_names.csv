@@ -1,0 +1,26 @@
+fname,description,type,values,actual
+age,Age of the patient in years,numerical,"{}",NA
+SDI,Social Deprivation Index,numerical,"{}",NA
+sex,Gender of the patient,binary,"{'0': 'Female', '1': 'Male'}","[0,1]"
+charlson_total,Total Charlson Comorbidity Index score,numerical,"{}",NA
+pack_years,Tobacco pack years (packs per day times years smoked),numerical,"{}",NA
+abuse_type,Substance abuse type,multinomial,"{'0': 'None', '1': 'Cigarettes', '2': 'Cigar', '3': 'Pipe', '5': 'E-cigarettes', '6': 'Marijuana', '7': 'Tobacco/betel nut chewing', '8': 'Cocaine', '97': 'Other'}",NA
+primary_site,Primary tumor site,multinomial,"{'3': 'Oropharynx - base of tongue', '4': 'Oropharynx - tonsil', '5': 'Oropharynx - soft palate', '6': 'Oropharynx - vallecula', '7': 'Oropharynx - lateral pharyngeal wall', '33': 'Oropharynx - NOS', '8': 'Larynx - supraglottis', '9': 'Larynx - glottis', '10': 'Larynx - subglottis', '34': 'Larynx - NOS', '11': 'Hypopharynx - pyriform sinus', '12': 'Hypopharynx - posterior pharyngeal wall', '36': 'Hypopharynx - NOS', '14': 'Oral cavity - oral tongue', '15': 'Oral cavity - floor of mouth', '16': 'Oral cavity - alveolar ridge', '17': 'Oral cavity - buccal mucosa', '18': 'Oral cavity - hard palate', '19': 'Oral cavity - lip mucosa', '35': 'Oral cavity - NOS', '28': 'Unknown primary'}",NA
+m,Clinical M stage,multinomial,"{'0': 'M0', '1': 'M1'}",NA
+dose_total,Prescription dose of radiotherapy in Gy,numerical,"{}",NA
+number_of_fractions,Number of radiotherapy fractions,numerical,"{}",NA
+rt_dur,Radiation therapy duration in days,numerical,"{}",NA
+biop_rt,Duration between biopsy and start of radiotherapy in days,numerical,"{}",NA
+cause_delay,Cause of delays in radiation therapy,multinomial,"{'0': 'No delay', '1': 'Other illness or hospitalization', '2': 'Device malfunction', '3': 'Patient no show or refused treatment', '5': 'Treatment paused per doctor instructions'}",NA
+smoking_history,Smoking history of the patient,multinomial,"{'1': 'Never smoker', '2': 'Former smoker (quit more than 3 months ago)', '3': 'Current smoker', '4': 'Current smoker during radiotherapy'}",NA
+t,Clinical T stage,multinomial,"{'0': 'TX or T0', '1': 'Tis', '2': 'T1', '3': 'T2', '4': 'T3', '5': 'T4a', '6': 'T4b', '7': 'T4 NOS'}",NA
+n,Clinical N stage,multinomial,"{'0': 'N0', '1': 'N1', '2': 'N2a', '3': 'N2b', '4': 'N2c', '5': 'N3', '6': 'N3a', '7': 'N3b'}",NA
+tumor_type,Tumor histology type,multinomial,"{'1': 'Melanoma', '2': 'Squamous cell carcinoma NOS', '3': 'Undifferentiated carcinoma'}",NA
+hpv_status,HPV status of the patient,multinomial,"{'1': 'Positive', '2': 'Negative', '96': 'Not applicable', '98': 'Not tested'}",NA
+timing_of_chemotherapy,Timing of chemotherapy relative to radiotherapy,multinomial,"{'0': 'No chemotherapy', '1': 'Definitive RT with concurrent chemotherapy', '2': 'Postoperative RT with concurrent chemotherapy', '3': 'Induction prior to RT or surgery', '5': 'Induction and concurrent', '6': 'Concurrent and adjuvant'}",NA
+concurrent_chemo_type,Concurrent chemotherapy type,multinomial,"{'0': 'No chemotherapy', '1': 'Cisplatin every 3 weeks', '2': 'Cisplatin weekly', '3': 'Carboplatin', '4': 'Cetuximab', '97': 'Other non-cisplatin regimen'}",NA
+neck_rt,Unilateral or bilateral neck radiotherapy,multinomial,"{'0': 'Neck not treated', '1': 'Unilateral neck', '2': 'Bilateral neck'}",NA
+altered_fractionation,Radiation fractionation schedule,multinomial,"{'1': 'Once daily', '3': 'Concomitant boost', '97': 'Other unusual fractionation'}",NA
+alcohol,Alcohol usage of the patient,multinomial,"{'1': 'No alcohol use', '2': 'Social drinker', '3': 'Occasional (1-10 per week)', '4': 'Frequent (more than 10 per week)', '5': 'Alcoholism - current drinker', '6': 'Alcoholism - past drinker', '7': 'Drinks - quantity unknown'}",NA
+race,Ethnicity of the patient,multinomial,"{'1': 'Caucasian', '2': 'African American', '4': 'Hispanic', '6': 'Middle Eastern'}",NA
+target,Head and neck cancer recurrence,binary,"{'1': 'no', '2': 'yes'}","[0,1]"

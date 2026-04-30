@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+age,age in years,,F
+trestbps,resting blood pressure in mm Hg,,F
+chol,serum cholesterol in mg/dl,,F
+thalach,maximum heart rate achieved,,F
+oldpeak,ST depression induced by exercise relative to rest,,F
+ca,number of major vessels colored by fluoroscopy,,F
+sex_1,sex being male,1.0,F
+cp_4,chest pain type 4,4.0,F
+restecg_0,resting electrocardiographic result 0,0.0,F
+restecg_2,resting electrocardiographic result 2,2.0,F
+exang_1,exercise induced angina,1.0,F
+slope_1,slope of peak exercise ST segment being 1,1.0,F
+slope_2,slope of peak exercise ST segment being 2,2.0,F
+thal_3.0,thalassemia type being 3,3.0,F
+thal_7.0,thalassemia type being 7,7.0,F
+num,diagnosis of heart disease,,T

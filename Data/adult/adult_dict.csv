@@ -1,0 +1,18 @@
+name,f_nl,actual_value,target
+age,age in years,,F
+fnlwgt,final weight,,F
+education-num,years of education,,F
+capital-gain,capital gains,,F
+capital-loss,capital losses,,F
+hours-per-week,hours worked per week,,F
+workclass_Private,work class being private sector,Private,F
+workclass_Self-emp-not-inc,work class being self-employed not incorporated,Self-emp-not-inc,F
+education_Bachelors,education being bachelors degree,Bachelors,F
+marital-status_Married-civ-spouse,marital status being married to civilian spouse,Married-civ-spouse,F
+marital-status_Never-married,marital status being never married,Never-married,F
+occupation_Exec-managerial,occupation being executive or managerial,Exec-managerial,F
+occupation_Prof-specialty,occupation being professional specialty,Prof-specialty,F
+relationship_Husband,relationship being husband,Husband,F
+sex_Male,sex being male,Male,F
+income_<=50K,income being less than or equal to 50K,<=50K,T
+income_>50K,income being greater than 50K,>50K,F

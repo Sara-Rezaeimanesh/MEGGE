@@ -1,0 +1,18 @@
+name,f_nl,actual_value,target
+radius1,mean radius of cell nuclei,,F
+texture1,mean texture (standard deviation of gray-scale values),,F
+perimeter1,mean perimeter of cell nuclei,,F
+area1,mean area of cell nuclei,,F
+concavity1,mean concavity (severity of concave portions of contour),,F
+concave_points1,mean number of concave points,,F
+radius2,standard error of radius,,F
+area2,standard error of area,,F
+radius3,worst (largest) radius,,F
+texture3,worst texture,,F
+perimeter3,worst perimeter,,F
+area3,worst area,,F
+compactness3,worst compactness,,F
+concavity3,worst concavity,,F
+concave_points3,worst concave points,,F
+Diagnosis_B,diagnosis being benign,B,T
+Diagnosis_M,diagnosis being malignant,M,F

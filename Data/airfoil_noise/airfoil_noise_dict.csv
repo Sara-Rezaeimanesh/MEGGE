@@ -1,0 +1,7 @@
+name,f_nl,actual_value,target
+frequency,frequency in Hertz,,F
+attack-angle,angle of attack in degrees,,F
+chord-length,chord length in meters,,F
+free-stream-velocity,free-stream velocity in meters per second,,F
+suction-side-displacement-thickness,suction side displacement thickness in meters,,F
+scaled-sound-pressure,scaled sound pressure level in decibels,,T

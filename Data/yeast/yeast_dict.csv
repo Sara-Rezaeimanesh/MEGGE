@@ -1,0 +1,15 @@
+name,f_nl,actual_value,target
+mcg,McGeoch's method signal sequence recognition score,,F
+gvh,von Heijne's method signal sequence recognition score,,F
+alm,ALOM membrane spanning region prediction score,,F
+mit,discriminant analysis score for mitochondrial proteins,,F
+erl,presence of HDEL substring,,F
+pox,peroxisomal targeting signal in C-terminus,,F
+vac,discriminant analysis score for vacuolar proteins,,F
+nuc,discriminant analysis score for nuclear proteins,,F
+localization_site_CYT,protein localization being cytosolic,CYT,T
+localization_site_MIT,protein localization being mitochondrial,MIT,T
+localization_site_NUC,protein localization being nuclear,NUC,T
+localization_site_ME2,protein localization being membrane protein uncleaved signal,ME2,T
+localization_site_ME3,protein localization being membrane protein cleaved signal,ME3,T
+localization_site_OTHER,protein localization being other sites,OTHER,T

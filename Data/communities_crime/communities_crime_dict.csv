@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+racepctblack,percentage of population that is African American,,F
+racePctWhite,percentage of population that is Caucasian,,F
+pctWInvInc,percentage of households with investment or rent income in 1989,,F
+AsianPerCap,per capita income for people with Asian heritage,,F
+MalePctDivorce,percentage of males who are divorced,,F
+FemalePctDiv,percentage of females who are divorced,,F
+PctFam2Par,percentage of families with kids that are headed by two parents,,F
+PctKids2Par,percentage of kids in family housing with two parents,,F
+NumIlleg,number of kids born to never married,,F
+PctIlleg,percentage of kids born to never married,,F
+PctPersDenseHous,percentage of persons in dense housing (more than 1 person per room),,F
+PctHousLess3BR,percentage of housing units with less than 3 bedrooms,,F
+HousVacant,number of vacant households,,F
+NumStreet,number of homeless people counted in the street,,F
+PctBornSameState,percentage of people born in the same state as currently living,,F
+ViolentCrimesPerPop,total number of violent crimes per 100K population,,T

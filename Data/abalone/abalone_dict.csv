@@ -1,0 +1,12 @@
+name,f_nl,actual_value,target
+Length,longest shell measurement in mm,,F
+Diameter,shell diameter perpendicular to length in mm,,F
+Height,height with meat in shell in mm,,F
+Whole_weight,whole abalone weight in grams,,F
+Shucked_weight,weight of meat in grams,,F
+Viscera_weight,gut weight after bleeding in grams,,F
+Shell_weight,shell weight after being dried in grams,,F
+Rings,number of rings (age indicator),,T
+Sex_F,sex being female,F,F
+Sex_I,sex being infant,I,F
+Sex_M,sex being male,M,F

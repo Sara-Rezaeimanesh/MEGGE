@@ -1,0 +1,11 @@
+name,f_nl,actual_value,target
+preg,number of times pregnant,,F
+plas,plasma glucose concentration in 2-hour oral glucose tolerance test,,F
+pres,diastolic blood pressure in mm Hg,,F
+skin,triceps skin fold thickness in mm,,F
+insu,2-hour serum insulin in mu U/ml,,F
+mass,body mass index (weight in kg/(height in m)^2),,F
+pedi,diabetes pedigree function,,F
+age,age in years,,F
+class_tested_negative,diabetes test being negative,tested_negative,T
+class_tested_positive,diabetes test being positive,tested_positive,F

@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+hr,hour of the day,,F
+temp,normalized temperature in Celsius,,F
+atemp,normalized feeling temperature in Celsius,,F
+hum,normalized humidity,,F
+windspeed,normalized wind speed,,F
+season_1,season being winter,1.0,F
+season_2,season being spring,2.0,F
+season_4,season being fall,4.0,F
+yr_0,year being 2011,0.0,F
+yr_1,year being 2012,1.0,F
+weekday_1,day of week being Monday,1.0,F
+weekday_5,day of week being Friday,5.0,F
+workingday_1,day being a working day,1.0,F
+weathersit_1,weather being clear or partly cloudy,1.0,F
+weathersit_3,weather being light snow or light rain,3.0,F
+cnt,count of total rental bikes,,T

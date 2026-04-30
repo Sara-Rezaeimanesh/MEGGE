@@ -1,0 +1,21 @@
+name,f_nl,actual_value,target
+Area,area of bean zone in pixels,,F
+Perimeter,bean circumference length,,F
+MajorAxisLength,longest line length in bean,,F
+MinorAxisLength,shortest perpendicular line length,,F
+AspectRatio,aspect ratio of bean,,F
+Eccentricity,eccentricity of ellipse,,F
+ConvexArea,convex area in pixels,,F
+EquivDiameter,equivalent diameter,,F
+Solidity,ratio of convex shell pixels to bean pixels,,F
+Roundness,roundness of bean,,F
+Compactness,compactness measure,,F
+ShapeFactor1,shape factor 1,,F
+ShapeFactor2,shape factor 2,,F
+ShapeFactor3,shape factor 3,,F
+ShapeFactor4,shape factor 4,,F
+Class_DERMASON,bean class being Dermason,DERMASON,T
+Class_HOROZ,bean class being Horoz,HOROZ,T
+Class_SEKER,bean class being Seker,SEKER,T
+Class_SIRA,bean class being Sira,SIRA,T
+Class_OTHER,bean class being other varieties,OTHER,T

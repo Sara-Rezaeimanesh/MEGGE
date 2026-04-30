@@ -1,0 +1,11 @@
+name,f_nl,actual_value,target
+X1,relative compactness,,F
+X2,surface area,,F
+X3,wall area,,F
+X4,roof area,,F
+X5,overall height,,F
+X6,orientation,,F
+X7,glazing area,,F
+X8,glazing area distribution,,F
+Y1,heating load,,T
+Y2,cooling load,,T

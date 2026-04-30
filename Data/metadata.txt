@@ -1,0 +1,840 @@
+bike sharing:
+	- instant: record index
+	- dteday : date
+	- season : season (1:winter, 2:spring, 3:summer, 4:fall)
+	- yr : year (0: 2011, 1:2012)
+	- mnth : month ( 1 to 12)
+	- hr : hour (0 to 23)
+	- holiday : weather day is holiday or not (extracted from http://dchr.dc.gov/page/holiday-schedule)
+	- weekday : day of the week
+	- workingday : if day is neither weekend nor holiday is 1, otherwise is 0.
+	+ weathersit : 
+		- 1: Clear, Few clouds, Partly cloudy, Partly cloudy
+		- 2: Mist + Cloudy, Mist + Broken clouds, Mist + Few clouds, Mist
+		- 3: Light Snow, Light Rain + Thunderstorm + Scattered clouds, Light Rain + Scattered clouds
+		- 4: Heavy Rain + Ice Pallets + Thunderstorm + Mist, Snow + Fog
+	- temp : Normalized temperature in Celsius. The values are derived via (t-t_min)/(t_max-t_min), t_min=-8, t_max=+39 (only in hourly scale)
+	- atemp: Normalized feeling temperature in Celsius. The values are derived via (t-t_min)/(t_max-t_min), t_min=-16, t_max=+50 (only in hourly scale)
+	- hum: Normalized humidity. The values are divided to 100 (max)
+	- windspeed: Normalized wind speed. The values are divided to 67 (max)
+	- casual: count of casual users
+	- registered: count of registered users
+	- cnt: count of total rental bikes including both casual and registered
+
+____________________________________________________________________________
+Abalone
+
+
+Name / Data Type / Measurement Unit / Description
+-----------------------------
+Sex / nominal / -- / M, F, and I (infant)
+Length / continuous / mm / Longest shell measurement
+Diameter	/ continuous / mm / perpendicular to length
+Height / continuous / mm / with meat in shell
+Whole weight / continuous / grams / whole abalone
+Shucked weight / continuous	 / grams / weight of meat
+Viscera weight / continuous / grams / gut weight (after bleeding)
+Shell weight / continuous / grams / after being dried
+Rings / integer / -- / +1.5 gives the age in years
+
+____________________________________________________________________________
+adult
+
+>50K, <=50K.
+
+age: continuous.
+workclass: Private, Self-emp-not-inc, Self-emp-inc, Federal-gov, Local-gov, State-gov, Without-pay, Never-worked.
+fnlwgt: continuous.
+education: Bachelors, Some-college, 11th, HS-grad, Prof-school, Assoc-acdm, Assoc-voc, 9th, 7th-8th, 12th, Masters, 1st-4th, 10th, Doctorate, 5th-6th, Preschool.
+education-num: continuous.
+marital-status: Married-civ-spouse, Divorced, Never-married, Separated, Widowed, Married-spouse-absent, Married-AF-spouse.
+occupation: Tech-support, Craft-repair, Other-service, Sales, Exec-managerial, Prof-specialty, Handlers-cleaners, Machine-op-inspct, Adm-clerical, Farming-fishing, Transport-moving, Priv-house-serv, Protective-serv, Armed-Forces.
+relationship: Wife, Own-child, Husband, Not-in-family, Other-relative, Unmarried.
+race: White, Asian-Pac-Islander, Amer-Indian-Eskimo, Other, Black.
+sex: Female, Male.
+capital-gain: continuous.
+capital-loss: continuous.
+hours-per-week: continuous.
+native-country: United-States, Cambodia, England, Puerto-Rico, Canada, Germany, Outlying-US(Guam-USVI-etc), India, Japan, Greece, South, China, Cuba, Iran, Honduras, Philippines, Italy, Poland, Jamaica, Vietnam, Mexico, Portugal, Ireland, France, Dominican-Republic, Laos, Ecuador, Taiwan, Haiti, Columbia, Hungary, Guatemala, Nicaragua, Scotland, Thailand, Yugoslavia, El-Salvador, Trinadad&Tobago, Peru, Hong, Holand-Netherlands.
+____________________________________________________________________________
+Airfoil noise
+This problem has the following inputs:
+1. Frequency, in Hertzs. 
+2. Angle of attack, in degrees. 
+3. Chord length, in meters.
+4. Free-stream velocity, in meters per second. 
+5. Suction side displacement thickness, in meters. 
+
+The only output is:
+6. Scaled sound pressure level, in decibels. 
+____________________________________________________________________________
+bank marketing:
+
+Input variables:
+   # bank client data:
+   1 - age (numeric)
+   2 - job : type of job (categorical: "admin.","unknown","unemployed","management","housemaid","entrepreneur","student",
+                                       "blue-collar","self-employed","retired","technician","services") 
+   3 - marital : marital status (categorical: "married","divorced","single"; note: "divorced" means divorced or widowed)
+   4 - education (categorical: "unknown","secondary","primary","tertiary")
+   5 - default: has credit in default? (binary: "yes","no")
+   6 - balance: average yearly balance, in euros (numeric) 
+   7 - housing: has housing loan? (binary: "yes","no")
+   8 - loan: has personal loan? (binary: "yes","no")
+   # related with the last contact of the current campaign:
+   9 - contact: contact communication type (categorical: "unknown","telephone","cellular") 
+  10 - day: last contact day of the month (numeric)
+  11 - month: last contact month of year (categorical: "jan", "feb", "mar", ..., "nov", "dec")
+  12 - duration: last contact duration, in seconds (numeric)
+   # other attributes:
+  13 - campaign: number of contacts performed during this campaign and for this client (numeric, includes last contact)
+  14 - pdays: number of days that passed by after the client was last contacted from a previous campaign (numeric, -1 means client was not previously contacted)
+  15 - previous: number of contacts performed before this campaign and for this client (numeric)
+  16 - poutcome: outcome of the previous marketing campaign (categorical: "unknown","other","failure","success")
+
+  Output variable (desired target):
+  17 - y - has the client subscribed a term deposit? (binary: "yes","no")
+
+____________________________________________________________________________
+breast cancer diagnostic:
+1) ID number
+2) Diagnosis (M = malignant, B = benign)
+3-32)
+
+Ten real-valued features are computed for each cell nucleus:
+
+	a) radius (mean of distances from center to points on the perimeter)
+	b) texture (standard deviation of gray-scale values)
+	c) perimeter
+	d) area
+	e) smoothness (local variation in radius lengths)
+	f) compactness (perimeter^2 / area - 1.0)
+	g) concavity (severity of concave portions of the contour)
+	h) concave points (number of concave portions of the contour)
+	i) symmetry 
+	j) fractal dimension ("coastline approximation" - 1)
+____________________________________________________________________________
+breast cancer original:
+
+1. Sample code number:            id number
+2. Clump Thickness:               1 - 10
+3. Uniformity of Cell Size:       1 - 10
+4. Uniformity of Cell Shape:      1 - 10
+5. Marginal Adhesion:             1 - 10
+6. Single Epithelial Cell Size:   1 - 10
+7. Bare Nuclei:                   1 - 10
+8. Bland Chromatin:               1 - 10
+9. Normal Nucleoli:               1 - 10
+10. Mitoses:                       1 - 10
+11. Class:                        (2 for benign, 4 for malignant)
+
+Class Labels
+
+2 = benign, 4 = malignant
+____________________________________________________________________________
+cervical cancer:
+
+(int) Age
+(int) Number of sexual partners
+(int) First sexual intercourse (age)
+(int) Num of pregnancies
+(bool) Smokes
+(bool) Smokes (years)
+(bool) Smokes (packs/year)
+(bool) Hormonal Contraceptives
+(int) Hormonal Contraceptives (years)
+(bool) IUD
+(int) IUD (years)
+(bool) STDs
+(int) STDs (number)
+(bool) STDs:condylomatosis
+(bool) STDs:cervical condylomatosis
+(bool) STDs:vaginal condylomatosis
+(bool) STDs:vulvo-perineal condylomatosis
+(bool) STDs:syphilis
+(bool) STDs:pelvic inflammatory disease
+(bool) STDs:genital herpes
+(bool) STDs:molluscum contagiosum
+(bool) STDs:AIDS
+(bool) STDs:HIV
+(bool) STDs:Hepatitis B
+(bool) STDs:HPV
+(int) STDs: Number of diagnosis
+(int) STDs: Time since first diagnosis
+(int) STDs: Time since last diagnosis
+(bool) Dx:Cancer
+(bool) Dx:CIN
+(bool) Dx:HPV
+(bool) Dx
+(bool) Hinselmann: target variable
+(bool) Schiller: target variable
+(bool) Cytology: target variable
+(bool) Biopsy: target variable  
+____________________________________________________________________________
+chronic kidney disease
+1.Age(numerical)
+  	  	age in years
+ 	2.Blood Pressure(numerical)
+	       	bp in mm/Hg
+ 	3.Specific Gravity(nominal)
+	  	sg - (1.005,1.010,1.015,1.020,1.025)
+ 	4.Albumin(nominal)
+		al - (0,1,2,3,4,5)
+ 	5.Sugar(nominal)
+		su - (0,1,2,3,4,5)
+ 	6.Red Blood Cells(nominal)
+		rbc - (normal,abnormal)
+ 	7.Pus Cell (nominal)
+		pc - (normal,abnormal)
+ 	8.Pus Cell clumps(nominal)
+		pcc - (present,notpresent)
+ 	9.Bacteria(nominal)
+		ba  - (present,notpresent)
+ 	10.Blood Glucose Random(numerical)		
+		bgr in mgs/dl
+ 	11.Blood Urea(numerical)	
+		bu in mgs/dl
+ 	12.Serum Creatinine(numerical)	
+		sc in mgs/dl
+ 	13.Sodium(numerical)
+		sod in mEq/L
+ 	14.Potassium(numerical)	
+		pot in mEq/L
+ 	15.Hemoglobin(numerical)
+		hemo in gms
+ 	16.Packed  Cell Volume(numerical)
+ 	17.White Blood Cell Count(numerical)
+		wc in cells/cumm
+ 	18.Red Blood Cell Count(numerical)	
+		rc in millions/cmm
+ 	19.Hypertension(nominal)	
+		htn - (yes,no)
+ 	20.Diabetes Mellitus(nominal)	
+		dm - (yes,no)
+ 	21.Coronary Artery Disease(nominal)
+		cad - (yes,no)
+ 	22.Appetite(nominal)	
+		appet - (good,poor)
+ 	23.Pedal Edema(nominal)
+		pe - (yes,no)	
+ 	24.Anemia(nominal)
+		ane - (yes,no)
+ 	25.Class (nominal)		
+		class - (ckd,notckd)
+
+Class Labels: ckd, notckd
+____________________________________________________________________________
+combined cycle power:
+
+Variable Name	Role	Type	Description	Units	Missing Values
+AT	Feature	Continuous	in the range 1.81°C and 37.11°C	C	no
+V	Feature	Continuous	in teh range 25.36-81.56 cm Hg	cm Hg	no
+AP	Feature	Continuous	in the range 992.89-1033.30 milibar	milibar	no
+RH	Feature	Continuous	in the range 25.56% to 100.16%	%	no
+PE	Target	Continuous	420.26-495.76 MW	MW	no
+____________________________________________________________________________
+communities crime:
+
+Attribute Information: (122 predictive, 5 non-predictive, 1 goal)
+  -- state: US state (by number) - not counted as predictive above, but if considered, should be consided nominal (nominal) 
+  -- county: numeric code for county - not predictive, and many missing values (numeric)
+  -- community: numeric code for community - not predictive and many missing values (numeric)
+  -- communityname: community name - not predictive - for information only (string)
+  -- fold: fold number for non-random 10 fold cross validation, potentially useful for debugging, paired tests - not predictive (numeric)
+  -- population: population for community: (numeric - decimal)
+  -- householdsize: mean people per household (numeric - decimal)
+  -- racepctblack: percentage of population that is african american (numeric - decimal)
+  -- racePctWhite: percentage of population that is caucasian (numeric - decimal)
+  -- racePctAsian: percentage of population that is of asian heritage (numeric - decimal)
+  -- racePctHisp: percentage of population that is of hispanic heritage (numeric - decimal)
+  -- agePct12t21: percentage of population that is 12-21 in age (numeric - decimal)
+  -- agePct12t29: percentage of population that is 12-29 in age (numeric - decimal)
+  -- agePct16t24: percentage of population that is 16-24 in age (numeric - decimal)
+  -- agePct65up: percentage of population that is 65 and over in age (numeric - decimal)
+  -- numbUrban: number of people living in areas classified as urban (numeric - decimal)
+  -- pctUrban: percentage of people living in areas classified as urban (numeric - decimal)
+  -- medIncome: median household income (numeric - decimal)
+  -- pctWWage: percentage of households with wage or salary income in 1989 (numeric - decimal)
+  -- pctWFarmSelf: percentage of households with farm or self employment income in 1989 (numeric - decimal)
+  -- pctWInvInc: percentage of households with investment / rent income in 1989 (numeric - decimal)
+  -- pctWSocSec: percentage of households with social security income in 1989 (numeric - decimal)
+  -- pctWPubAsst: percentage of households with public assistance income in 1989 (numeric - decimal)
+  -- pctWRetire: percentage of households with retirement income in 1989 (numeric - decimal)
+  -- medFamInc: median family income (differs from household income for non-family households) (numeric - decimal)
+  -- perCapInc: per capita income (numeric - decimal)
+  -- whitePerCap: per capita income for caucasians (numeric - decimal)
+  -- blackPerCap: per capita income for african americans (numeric - decimal)
+  -- indianPerCap: per capita income for native americans (numeric - decimal)
+  -- AsianPerCap: per capita income for people with asian heritage (numeric - decimal)
+  -- OtherPerCap: per capita income for people with 'other' heritage (numeric - decimal)
+  -- HispPerCap: per capita income for people with hispanic heritage (numeric - decimal)
+  -- NumUnderPov: number of people under the poverty level (numeric - decimal)
+  -- PctPopUnderPov: percentage of people under the poverty level (numeric - decimal)
+  -- PctLess9thGrade: percentage of people 25 and over with less than a 9th grade education (numeric - decimal)
+  -- PctNotHSGrad: percentage of people 25 and over that are not high school graduates (numeric - decimal)
+  -- PctBSorMore: percentage of people 25 and over with a bachelors degree or higher education (numeric - decimal)
+  -- PctUnemployed: percentage of people 16 and over, in the labor force, and unemployed (numeric - decimal)
+  -- PctEmploy: percentage of people 16 and over who are employed (numeric - decimal)
+  -- PctEmplManu: percentage of people 16 and over who are employed in manufacturing (numeric - decimal)
+  -- PctEmplProfServ: percentage of people 16 and over who are employed in professional services (numeric - decimal)
+  -- PctOccupManu: percentage of people 16 and over who are employed in manufacturing (numeric - decimal)   ########
+  -- PctOccupMgmtProf: percentage of people 16 and over who are employed in management or professional occupations (numeric - decimal)
+  -- MalePctDivorce: percentage of males who are divorced (numeric - decimal)
+  -- MalePctNevMarr: percentage of males who have never married (numeric - decimal)
+  -- FemalePctDiv: percentage of females who are divorced (numeric - decimal)
+  -- TotalPctDiv: percentage of population who are divorced (numeric - decimal)
+  -- PersPerFam: mean number of people per family (numeric - decimal)
+  -- PctFam2Par: percentage of families (with kids) that are headed by two parents (numeric - decimal)
+  -- PctKids2Par: percentage of kids in family housing with two parents (numeric - decimal)
+  -- PctYoungKids2Par: percent of kids 4 and under in two parent households (numeric - decimal)
+  -- PctTeen2Par: percent of kids age 12-17 in two parent households (numeric - decimal)
+  -- PctWorkMomYoungKids: percentage of moms of kids 6 and under in labor force (numeric - decimal)
+  -- PctWorkMom: percentage of moms of kids under 18 in labor force (numeric - decimal)
+  -- NumIlleg: number of kids born to never married (numeric - decimal)
+  -- PctIlleg: percentage of kids born to never married (numeric - decimal)
+  -- NumImmig: total number of people known to be foreign born (numeric - decimal)
+  -- PctImmigRecent: percentage of _immigrants_ who immigated within last 3 years (numeric - decimal)
+  -- PctImmigRec5: percentage of _immigrants_ who immigated within last 5 years (numeric - decimal)
+  -- PctImmigRec8: percentage of _immigrants_ who immigated within last 8 years (numeric - decimal)
+  -- PctImmigRec10: percentage of _immigrants_ who immigated within last 10 years (numeric - decimal)
+  -- PctRecentImmig: percent of _population_ who have immigrated within the last 3 years (numeric - decimal)
+  -- PctRecImmig5: percent of _population_ who have immigrated within the last 5 years (numeric - decimal)
+  -- PctRecImmig8: percent of _population_ who have immigrated within the last 8 years (numeric - decimal)
+  -- PctRecImmig10: percent of _population_ who have immigrated within the last 10 years (numeric - decimal)
+  -- PctSpeakEnglOnly: percent of people who speak only English (numeric - decimal)
+  -- PctNotSpeakEnglWell: percent of people who do not speak English well (numeric - decimal)
+  -- PctLargHouseFam: percent of family households that are large (6 or more) (numeric - decimal)
+  -- PctLargHouseOccup: percent of all occupied households that are large (6 or more people) (numeric - decimal)
+  -- PersPerOccupHous: mean persons per household (numeric - decimal)
+  -- PersPerOwnOccHous: mean persons per owner occupied household (numeric - decimal)
+  -- PersPerRentOccHous: mean persons per rental household (numeric - decimal)
+  -- PctPersOwnOccup: percent of people in owner occupied households (numeric - decimal)
+  -- PctPersDenseHous: percent of persons in dense housing (more than 1 person per room) (numeric - decimal)
+  -- PctHousLess3BR: percent of housing units with less than 3 bedrooms (numeric - decimal)
+  -- MedNumBR: median number of bedrooms (numeric - decimal)
+  -- HousVacant: number of vacant households (numeric - decimal)
+  -- PctHousOccup: percent of housing occupied (numeric - decimal)
+  -- PctHousOwnOcc: percent of households owner occupied (numeric - decimal)
+  -- PctVacantBoarded: percent of vacant housing that is boarded up (numeric - decimal)
+  -- PctVacMore6Mos: percent of vacant housing that has been vacant more than 6 months (numeric - decimal)
+  -- MedYrHousBuilt: median year housing units built (numeric - decimal)
+  -- PctHousNoPhone: percent of occupied housing units without phone (in 1990, this was rare!) (numeric - decimal)
+  -- PctWOFullPlumb: percent of housing without complete plumbing facilities (numeric - decimal)
+  -- OwnOccLowQuart: owner occupied housing - lower quartile value (numeric - decimal)
+  -- OwnOccMedVal: owner occupied housing - median value (numeric - decimal)
+  -- OwnOccHiQuart: owner occupied housing - upper quartile value (numeric - decimal)
+  -- RentLowQ: rental housing - lower quartile rent (numeric - decimal)
+  -- RentMedian: rental housing - median rent (Census variable H32B from file STF1A) (numeric - decimal)
+  -- RentHighQ: rental housing - upper quartile rent (numeric - decimal)
+  -- MedRent: median gross rent (Census variable H43A from file STF3A - includes utilities) (numeric - decimal)
+  -- MedRentPctHousInc: median gross rent as a percentage of household income (numeric - decimal)
+  -- MedOwnCostPctInc: median owners cost as a percentage of household income - for owners with a mortgage (numeric - decimal)
+  -- MedOwnCostPctIncNoMtg: median owners cost as a percentage of household income - for owners without a mortgage (numeric - decimal)
+  -- NumInShelters: number of people in homeless shelters (numeric - decimal)
+  -- NumStreet: number of homeless people counted in the street (numeric - decimal)
+  -- PctForeignBorn: percent of people foreign born (numeric - decimal)
+  -- PctBornSameState: percent of people born in the same state as currently living (numeric - decimal)
+  -- PctSameHouse85: percent of people living in the same house as in 1985 (5 years before) (numeric - decimal)
+  -- PctSameCity85: percent of people living in the same city as in 1985 (5 years before) (numeric - decimal)
+  -- PctSameState85: percent of people living in the same state as in 1985 (5 years before) (numeric - decimal)
+  -- LemasSwornFT: number of sworn full time police officers (numeric - decimal)
+  -- LemasSwFTPerPop: sworn full time police officers per 100K population (numeric - decimal)
+  -- LemasSwFTFieldOps: number of sworn full time police officers in field operations (on the street as opposed to administrative etc) (numeric - decimal)
+  -- LemasSwFTFieldPerPop: sworn full time police officers in field operations (on the street as opposed to administrative etc) per 100K population (numeric - decimal)
+  -- LemasTotalReq: total requests for police (numeric - decimal)
+  -- LemasTotReqPerPop: total requests for police per 100K popuation (numeric - decimal)
+  -- PolicReqPerOffic: total requests for police per police officer (numeric - decimal)
+  -- PolicPerPop: police officers per 100K population (numeric - decimal)
+  -- RacialMatchCommPol: a measure of the racial match between the community and the police force. High values indicate proportions in community and police force are similar (numeric - decimal)
+  -- PctPolicWhite: percent of police that are caucasian (numeric - decimal)
+  -- PctPolicBlack: percent of police that are african american (numeric - decimal)
+  -- PctPolicHisp: percent of police that are hispanic (numeric - decimal)
+  -- PctPolicAsian: percent of police that are asian (numeric - decimal)
+  -- PctPolicMinor: percent of police that are minority of any kind (numeric - decimal)
+  -- OfficAssgnDrugUnits: number of officers assigned to special drug units (numeric - decimal)
+  -- NumKindsDrugsSeiz: number of different kinds of drugs seized (numeric - decimal)
+  -- PolicAveOTWorked: police average overtime worked (numeric - decimal)
+  -- LandArea: land area in square miles (numeric - decimal)
+  -- PopDens: population density in persons per square mile (numeric - decimal)
+  -- PctUsePubTrans: percent of people using public transit for commuting (numeric - decimal)
+  -- PolicCars: number of police cars (numeric - decimal)
+  -- PolicOperBudg: police operating budget (numeric - decimal)
+  -- LemasPctPolicOnPatr: percent of sworn full time police officers on patrol (numeric - decimal)
+  -- LemasGangUnitDeploy: gang unit deployed (numeric - decimal - but really ordinal - 0 means NO, 1 means YES,  0.5 means Part Time)
+  -- LemasPctOfficDrugUn: percent of officers assigned to drug units (numeric - decimal)
+  -- PolicBudgPerPop: police operating budget per population (numeric - decimal)
+  -- ViolentCrimesPerPop: total number of violent crimes per 100K popuation (numeric - decimal) GOAL attribute (to be predicted)
+
+Summary Statistics:
+			Min	Max	 Mean	 SD	Correl	Median	 Mode	Missing
+population		0	1	 0.06	 0.13	 0.37	 0.02	 0.01	0
+householdsize		0	1	 0.46	 0.16	-0.03	 0.44	 0.41	0
+racepctblack		0	1	 0.18	 0.25	 0.63	 0.06	 0.01	0
+racePctWhite		0	1	 0.75	 0.24	-0.68	 0.85	 0.98	0
+racePctAsian		0	1	 0.15	 0.21	 0.04	 0.07	 0.02	0
+racePctHisp		0	1	 0.14	 0.23	 0.29	 0.04	 0.01	0
+agePct12t21		0	1	 0.42	 0.16	 0.06	 0.4	 0.38	0
+agePct12t29		0	1	 0.49	 0.14	 0.15	 0.48	 0.49	0
+agePct16t24		0	1	 0.34	 0.17	 0.10	 0.29	 0.29	0
+agePct65up		0	1	 0.42	 0.18	 0.07	 0.42	 0.47	0
+numbUrban		0	1	 0.06	 0.13	 0.36	 0.03	 0	0
+pctUrban		0	1	 0.70	 0.44	 0.08	 1	 1	0
+medIncome		0	1	 0.36	 0.21	-0.42	 0.32	 0.23	0
+pctWWage		0	1	 0.56	 0.18	-0.31	 0.56	 0.58	0
+pctWFarmSelf		0	1	 0.29	 0.20	-0.15	 0.23	 0.16	0
+pctWInvInc		0	1	 0.50	 0.18	-0.58	 0.48	 0.41	0
+pctWSocSec		0	1	 0.47	 0.17	 0.12	 0.475	 0.56	0
+pctWPubAsst		0	1	 0.32	 0.22	 0.57	 0.26	 0.1	0
+pctWRetire		0	1	 0.48	 0.17	-0.10	 0.47	 0.44	0
+medFamInc		0	1	 0.38	 0.20	-0.44	 0.33	 0.25	0
+perCapInc		0	1	 0.35	 0.19	-0.35	 0.3	 0.23	0
+whitePerCap		0	1	 0.37	 0.19	-0.21	 0.32	 0.3	0
+blackPerCap		0	1	 0.29	 0.17	-0.28	 0.25	 0.18	0
+indianPerCap		0	1	 0.20	 0.16	-0.09	 0.17	 0	0
+AsianPerCap		0	1	 0.32	 0.20	-0.16	 0.28	 0.18	0
+OtherPerCap		0	1	 0.28	 0.19	-0.13	 0.25	 0	1
+HispPerCap		0	1	 0.39	 0.18	-0.24	 0.345	 0.3	0
+NumUnderPov		0	1	 0.06	 0.13	 0.45	 0.02	 0.01	0
+PctPopUnderPov		0	1	 0.30	 0.23	 0.52	 0.25	 0.08	0
+PctLess9thGrade		0	1	 0.32	 0.21	 0.41	 0.27	 0.19	0
+PctNotHSGrad		0	1	 0.38	 0.20	 0.48	 0.36	 0.39	0
+PctBSorMore		0	1	 0.36	 0.21	-0.31	 0.31	 0.18	0
+PctUnemployed		0	1	 0.36	 0.20	 0.50	 0.32	 0.24	0
+PctEmploy		0	1	 0.50	 0.17	-0.33	 0.51	 0.56	0
+PctEmplManu		0	1	 0.40	 0.20	-0.04	 0.37	 0.26	0
+PctEmplProfServ		0	1	 0.44	 0.18	-0.07	 0.41	 0.36	0
+PctOccupManu		0	1	 0.39	 0.20	 0.30	 0.37	 0.32	0
+PctOccupMgmtProf	0	1	 0.44	 0.19	-0.34	 0.4	 0.36	0
+MalePctDivorce		0	1	 0.46	 0.18	 0.53	 0.47	 0.56	0
+MalePctNevMarr		0	1	 0.43	 0.18	 0.30	 0.4	 0.38	0
+FemalePctDiv		0	1	 0.49	 0.18	 0.56	 0.5	 0.54	0
+TotalPctDiv		0	1	 0.49	 0.18	 0.55	 0.5	 0.57	0
+PersPerFam		0	1	 0.49	 0.15	 0.14	 0.47	 0.44	0
+PctFam2Par		0	1	 0.61	 0.20	-0.71	 0.63	 0.7	0
+PctKids2Par		0	1	 0.62	 0.21	-0.74	 0.64	 0.72	0
+PctYoungKids2Par	0	1	 0.66	 0.22	-0.67	 0.7	 0.91	0
+PctTeen2Par		0	1	 0.58	 0.19	-0.66	 0.61	 0.6	0
+PctWorkMomYoungKids	0	1	 0.50	 0.17	-0.02	 0.51	 0.51	0
+PctWorkMom		0	1	 0.53	 0.18	-0.15	 0.54	 0.57	0
+NumIlleg		0	1	 0.04	 0.11	 0.47	 0.01	 0	0
+PctIlleg		0	1	 0.25	 0.23	 0.74	 0.17	 0.09	0
+NumImmig		0	1	 0.03	 0.09	 0.29	 0.01	 0	0
+PctImmigRecent		0	1	 0.32	 0.22	 0.17	 0.29	 0	0
+PctImmigRec5		0	1	 0.36	 0.21	 0.22	 0.34	 0	0
+PctImmigRec8		0	1	 0.40	 0.20	 0.25	 0.39	 0.26	0
+PctImmigRec10		0	1	 0.43	 0.19	 0.29	 0.43	 0.43	0
+PctRecentImmig		0	1	 0.18	 0.24	 0.23	 0.09	 0.01	0
+PctRecImmig5		0	1	 0.18	 0.24	 0.25	 0.08	 0.02	0
+PctRecImmig8		0	1	 0.18	 0.24	 0.25	 0.09	 0.02	0
+PctRecImmig10		0	1	 0.18	 0.23	 0.26	 0.09	 0.02	0
+PctSpeakEnglOnly	0	1	 0.79	 0.23	-0.24	 0.87	 0.96	0
+PctNotSpeakEnglWell	0	1	 0.15	 0.22	 0.30	 0.06	 0.03	0
+PctLargHouseFam		0	1	 0.27	 0.20	 0.38	 0.2	 0.17	0
+PctLargHouseOccup	0	1	 0.25	 0.19	 0.29	 0.19	 0.19	0
+PersPerOccupHous	0	1	 0.46	 0.17	-0.04	 0.44	 0.37	0
+PersPerOwnOccHous	0	1	 0.49	 0.16	-0.12	 0.48	 0.45	0
+PersPerRentOccHous	0	1	 0.40	 0.19	 0.25	 0.36	 0.32	0
+PctPersOwnOccup		0	1	 0.56	 0.20	-0.53	 0.56	 0.54	0
+PctPersDenseHous	0	1	 0.19	 0.21	 0.45	 0.11	 0.06	0
+PctHousLess3BR		0	1	 0.50	 0.17	 0.47	 0.51	 0.53	0
+MedNumBR		0	1	 0.31	 0.26	-0.36	 0.5	 0.5	0
+HousVacant		0	1	 0.08	 0.15	 0.42	 0.03	 0.01	0
+PctHousOccup		0	1	 0.72	 0.19	-0.32	 0.77	 0.88	0
+PctHousOwnOcc		0	1	 0.55	 0.19	-0.47	 0.54	 0.52	0
+PctVacantBoarded	0	1	 0.20	 0.22	 0.48	 0.13	 0	0
+PctVacMore6Mos		0	1	 0.43	 0.19	 0.02	 0.42	 0.44	0
+MedYrHousBuilt		0	1	 0.49	 0.23	-0.11	 0.52	 0	0
+PctHousNoPhone		0	1	 0.26	 0.24	 0.49	 0.185	 0.01	0
+PctWOFullPlumb		0	1	 0.24	 0.21	 0.36	 0.19	 0	0
+OwnOccLowQuart		0	1	 0.26	 0.22	-0.21	 0.18	 0.09	0
+OwnOccMedVal		0	1	 0.26	 0.23	-0.19	 0.17	 0.08	0
+OwnOccHiQuart		0	1	 0.27	 0.24	-0.17	 0.18	 0.08	0
+RentLowQ		0	1	 0.35	 0.22	-0.25	 0.31	 0.13	0
+RentMedian		0	1	 0.37	 0.21	-0.24	 0.33	 0.19	0
+RentHighQ		0	1	 0.42	 0.25	-0.23	 0.37	 1	0
+MedRent			0	1	 0.38	 0.21	-0.24	 0.34	 0.17	0
+MedRentPctHousInc	0	1	 0.49	 0.17	 0.33	 0.48	 0.4	0
+MedOwnCostPctInc	0	1	 0.45	 0.19	 0.06	 0.45	 0.41	0
+MedOwnCostPctIncNoMtg	0	1	 0.40	 0.19	 0.05	 0.37	 0.24	0
+NumInShelters		0	1	 0.03	 0.10	 0.38	 0	 0	0
+NumStreet		0	1	 0.02	 0.10	 0.34	 0	 0	0
+PctForeignBorn		0	1	 0.22	 0.23	 0.19	 0.13	 0.03	0
+PctBornSameState	0	1	 0.61	 0.20	-0.08	 0.63	 0.78	0
+PctSameHouse85		0	1	 0.54	 0.18	-0.16	 0.54	 0.59	0
+PctSameCity85		0	1	 0.63	 0.20	 0.08	 0.67	 0.74	0
+PctSameState85		0	1	 0.65	 0.20	-0.02	 0.7	 0.79	0
+LemasSwornFT		0	1	 0.07	 0.14	 0.34	 0.02	 0.02	1675
+LemasSwFTPerPop		0	1	 0.22	 0.16	 0.15	 0.18	 0.2	1675
+LemasSwFTFieldOps	0	1	 0.92	 0.13	-0.33	 0.97	 0.98	1675
+LemasSwFTFieldPerPop	0	1	 0.25	 0.16	 0.16	 0.21	 0.19	1675
+LemasTotalReq		0	1	 0.10	 0.16	 0.35	 0.04	 0.02	1675
+LemasTotReqPerPop	0	1	 0.22	 0.16	 0.27	 0.17	 0.14	1675
+PolicReqPerOffic	0	1	 0.34	 0.20	 0.17	 0.29	 0.23	1675
+PolicPerPop		0	1	 0.22	 0.16	 0.15	 0.18	 0.2	1675
+RacialMatchCommPol	0	1	 0.69	 0.23	-0.46	 0.74	 0.78	1675
+PctPolicWhite		0	1	 0.73	 0.22	-0.44	 0.78	 0.72	1675
+PctPolicBlack		0	1	 0.22	 0.24	 0.54	 0.12	 0	1675
+PctPolicHisp		0	1	 0.13	 0.20	 0.12	 0.06	 0	1675
+PctPolicAsian		0	1	 0.11	 0.23	 0.10	 0	 0	1675
+PctPolicMinor		0	1	 0.26	 0.23	 0.49	 0.2	 0.07	1675
+OfficAssgnDrugUnits	0	1	 0.08	 0.12	 0.34	 0.04	 0.03	1675
+NumKindsDrugsSeiz	0	1	 0.56	 0.20	 0.13	 0.57	 0.57	1675
+PolicAveOTWorked	0	1	 0.31	 0.23	 0.03	 0.26	 0.19	1675
+LandArea		0	1	 0.07	 0.11	 0.20	 0.04	 0.01	0
+PopDens			0	1	 0.23	 0.20	 0.28	 0.17	 0.09	0
+PctUsePubTrans		0	1	 0.16	 0.23	 0.15	 0.07	 0.01	0
+PolicCars		0	1	 0.16	 0.21	 0.38	 0.08	 0.02	1675
+PolicOperBudg		0	1	 0.08	 0.14	 0.34	 0.03	 0.02	1675
+LemasPctPolicOnPatr	0	1	 0.70	 0.21	-0.08	 0.75	 0.74	1675
+LemasGangUnitDeploy	0	1	 0.44	 0.41	 0.12	 0.5	 0	1675
+LemasPctOfficDrugUn	0	1	 0.09	 0.24	 0.35	 0	 0	0
+PolicBudgPerPop		0	1	 0.20	 0.16	 0.10	 0.15	 0.12	1675
+ViolentCrimesPerPop	0	1	 0.24	 0.23	 1.00	 0.15	 0.03	0
+
+Distribution of the Goal Variable (Violent Crimes per Population):
+   Range	Frequency
+0.000-0.067	484
+0.067-0.133	420
+0.133-0.200	284
+0.200-0.267	177
+0.267-0.333	142
+0.333-0.400	113
+0.400-0.467	 59
+0.467-0.533	 76
+0.533-0.600	 57
+0.600-0.667	 38
+0.667-0.733	 37
+0.733-0.800	 20
+0.800-0.867	 23
+0.867-0.933	 14
+0.933-1.000	 50
+____________________________________________________________________________
+concrete strength:
+
+Name -- Data Type -- Measurement -- Description
+
+Cement (component 1) -- quantitative -- kg in a m3 mixture -- Input Variable
+Blast Furnace Slag (component 2) -- quantitative -- kg in a m3 mixture -- Input Variable
+Fly Ash (component 3) -- quantitative  -- kg in a m3 mixture -- Input Variable
+Water  (component 4) -- quantitative  -- kg in a m3 mixture -- Input Variable
+Superplasticizer (component 5) -- quantitative -- kg in a m3 mixture -- Input Variable
+Coarse Aggregate  (component 6) -- quantitative -- kg in a m3 mixture -- Input Variable
+Fine Aggregate (component 7)	 -- quantitative  -- kg in a m3 mixture -- Input Variable
+Age -- quantitative  -- Day (1~365) -- Input Variable
+Concrete compressive strength -- quantitative -- MPa -- Output Variable
+____________________________________________________________________________
+dry bean:
+
+1.) Area (A): The area of a bean zone and the number of pixels within its boundaries.
+2.) Perimeter (P): Bean circumference is defined as the length of its border.
+3.) Major axis length (L): The distance between the ends of the longest line that can be drawn from a bean.
+4.) Minor axis length (l): The longest line that can be drawn from the bean while standing perpendicular to the main axis.
+5.) Aspect ratio (K): Defines the relationship between L and l.
+6.) Eccentricity (Ec): Eccentricity of the ellipse having the same moments as the region.
+7.) Convex area (C): Number of pixels in the smallest convex polygon that can contain the area of a bean seed.
+8.) Equivalent diameter (Ed): The diameter of a circle having the same area as a bean seed area.
+9.) Extent (Ex): The ratio of the pixels in the bounding box to the bean area.
+10.)Solidity (S): Also known as convexity. The ratio of the pixels in the convex shell to those found in beans.
+11.)Roundness (R): Calculated with the following formula: (4piA)/(P^2)
+12.)Compactness (CO): Measures the roundness of an object: Ed/L
+13.)ShapeFactor1 (SF1)
+14.)ShapeFactor2 (SF2)
+15.)ShapeFactor3 (SF3)
+16.)ShapeFactor4 (SF4)
+17.)Class (Seker, Barbunya, Bombay, Cali, Dermosan, Horoz and Sira)
+
+Class Labels
+
+Seker, Barbunya, Bombay, Cali, Dermosan, Horoz, and Sira
+____________________________________________________________________________
+ecoli:
+
+Variable Name	Role	Type	Description	Units	Missing Values
+Sequence	ID	Categorical	Accession number for the SWISS-PROT database		no
+mcg	Feature	Continuous	McGeoch's method for signal sequence recognition		no
+gvh	Feature	Continuous	von Heijne's method for signal sequence recognition		no
+lip	Feature	Binary	von Heijne's Signal Peptidase II consensus sequence score		no
+chg	Feature	Binary	Presence of charge on N-terminus of predicted lipoproteins		no
+aac	Feature	Continuous	score of discriminant analysis of the amino acid content of outer membrane and periplasmic proteins		no
+alm1	Feature	Continuous	score of the ALOM membrane spanning region prediction program		no
+alm2	Feature	Continuous	score of ALOM program after excluding putative cleavable signal regions from the sequence		no
+class	Target	Categorical			no
+
+Class Labels
+
+  cp  (cytoplasm)                                    143
+  im  (inner membrane without signal sequence)        77               
+  pp  (perisplasm)                                    52
+  imU (inner membrane, uncleavable signal sequence)   35
+  om  (outer membrane)                                20
+  omL (outer membrane lipoprotein)                     5
+  imL (inner membrane lipoprotein)                     2
+  imS (inner membrane, cleavable signal sequence)      2
+
+____________________________________________________________________________
+energy efficiency:
+
+The dataset contains eight attributes (or features, denoted by X1...X8) and two responses (or outcomes, denoted by y1 and y2). The aim is to use the eight features to predict each of the two responses.
+
+Specifically:
+X1	Relative Compactness
+X2	Surface Area
+X3	Wall Area
+X4	Roof Area
+X5	Overall Height
+X6	Orientation
+X7	Glazing Area
+X8	Glazing Area Distribution
+y1	Heating Load
+y2	Cooling Load
+____________________________________________________________________________
+forest fires:
+
+For more information, read [Cortez and Morais, 2007].
+   1. X - x-axis spatial coordinate within the Montesinho park map: 1 to 9
+   2. Y - y-axis spatial coordinate within the Montesinho park map: 2 to 9
+   3. month - month of the year: 'jan' to 'dec' 
+   4. day - day of the week: 'mon' to 'sun'
+   5. FFMC - FFMC index from the FWI system: 18.7 to 96.20
+   6. DMC - DMC index from the FWI system: 1.1 to 291.3 
+   7. DC - DC index from the FWI system: 7.9 to 860.6 
+   8. ISI - ISI index from the FWI system: 0.0 to 56.10
+   9. temp - temperature in Celsius degrees: 2.2 to 33.30
+   10. RH - relative humidity in %: 15.0 to 100
+   11. wind - wind speed in km/h: 0.40 to 9.40 
+   12. rain - outside rain in mm/m2 : 0.0 to 6.4 
+   13. area - the burned area of the forest (in ha): 0.00 to 1090.84 
+   (this output variable is very skewed towards 0.0, thus it may make
+    sense to model with the logarithm transform).
+____________________________________________________________________________
+German credit:
+
+Attribute 1:  (qualitative)      
+ Status of existing checking account
+             A11 :      ... <    0 DM
+	       A12 : 0 <= ... <  200 DM
+	       A13 :      ... >= 200 DM / salary assignments for at least 1 year
+               A14 : no checking account
+
+Attribute 2:  (numerical)
+	      Duration in month
+
+Attribute 3:  (qualitative)
+	      Credit history
+	      A30 : no credits taken/ all credits paid back duly
+              A31 : all credits at this bank paid back duly
+	      A32 : existing credits paid back duly till now
+              A33 : delay in paying off in the past
+	      A34 : critical account/  other credits existing (not at this bank)
+
+Attribute 4:  (qualitative)
+	      Purpose
+	      A40 : car (new)
+	      A41 : car (used)
+	      A42 : furniture/equipment
+	      A43 : radio/television
+	      A44 : domestic appliances
+	      A45 : repairs
+	      A46 : education
+	      A47 : (vacation - does not exist?)
+	      A48 : retraining
+	      A49 : business
+	      A410 : others
+
+Attribute 5:  (numerical)
+	      Credit amount
+
+Attibute 6:  (qualitative)
+	      Savings account/bonds
+	      A61 :          ... <  100 DM
+	      A62 :   100 <= ... <  500 DM
+	      A63 :   500 <= ... < 1000 DM
+	      A64 :          .. >= 1000 DM
+              A65 :   unknown/ no savings account
+
+Attribute 7:  (qualitative)
+	      Present employment since
+	      A71 : unemployed
+	      A72 :       ... < 1 year
+	      A73 : 1  <= ... < 4 years  
+	      A74 : 4  <= ... < 7 years
+	      A75 :       .. >= 7 years
+
+Attribute 8:  (numerical)
+	      Installment rate in percentage of disposable income
+
+Attribute 9:  (qualitative)
+	      Personal status and sex
+	      A91 : male   : divorced/separated
+	      A92 : female : divorced/separated/married
+              A93 : male   : single
+	      A94 : male   : married/widowed
+	      A95 : female : single
+
+Attribute 10: (qualitative)
+	      Other debtors / guarantors
+	      A101 : none
+	      A102 : co-applicant
+	      A103 : guarantor
+
+Attribute 11: (numerical)
+	      Present residence since
+
+Attribute 12: (qualitative)
+	      Property
+	      A121 : real estate
+	      A122 : if not A121 : building society savings agreement/ life insurance
+              A123 : if not A121/A122 : car or other, not in attribute 6
+	      A124 : unknown / no property
+
+Attribute 13: (numerical)
+	      Age in years
+
+Attribute 14: (qualitative)
+	      Other installment plans 
+	      A141 : bank
+	      A142 : stores
+	      A143 : none
+
+Attribute 15: (qualitative)
+	      Housing
+	      A151 : rent
+	      A152 : own
+	      A153 : for free
+
+Attribute 16: (numerical)
+              Number of existing credits at this bank
+
+Attribute 17: (qualitative)
+	      Job
+	      A171 : unemployed/ unskilled  - non-resident
+	      A172 : unskilled - resident
+	      A173 : skilled employee / official
+	      A174 : management/ self-employed/
+		     highly qualified employee/ officer
+
+Attribute 18: (numerical)
+	      Number of people being liable to provide maintenance for
+
+Attribute 19: (qualitative)
+	      Telephone
+	      A191 : none
+	      A192 : yes, registered under the customers name
+
+Attribute 20: (qualitative)
+	      foreign worker
+	      A201 : yes
+	      A202 : no
+____________________________________________________________________________
+glass:
+
+1. Id number: 1 to 214
+2. RI: refractive index
+3. Na: Sodium (unit measurement: weight percent in corresponding oxide, as are attributes 4-10)
+4. Mg: Magnesium
+5. Al: Aluminum
+6. Si: Silicon
+7. K: Potassium
+8. Ca: Calcium
+9. Ba: Barium
+10. Fe: Iron
+11. Type of glass: (class attribute)
+     -- 1 building_windows_float_processed
+     -- 2 building_windows_non_float_processed
+     -- 3 vehicle_windows_float_processed
+     -- 4 vehicle_windows_non_float_processed (none in this database)
+     -- 5 containers
+     -- 6 tableware
+     -- 7 headlamps
+
+Class Labels
+
+1: building_windows_float_processed
+2: building_windows_non_float_processed
+3: vehicle_windows_float_processed
+4: vehicle_windows_non_float_processed (none in this database)
+5: containers
+6: tableware
+7: headlamps
+
+____________________________________________________________________________
+heart disease:
+
+Variable Name	Role	Type	Demographic	Description	Units	Missing Values
+age	Feature	Integer	Age		years	no
+sex	Feature	Categorical	Sex			no
+cp	Feature	Categorical				no
+trestbps	Feature	Integer		resting blood pressure (on admission to the hospital)	mm Hg	no
+chol	Feature	Integer		serum cholestoral	mg/dl	no
+fbs	Feature	Categorical		fasting blood sugar > 120 mg/dl		no
+restecg	Feature	Categorical				no
+thalach	Feature	Integer		maximum heart rate achieved		no
+exang	Feature	Categorical		exercise induced angina		no
+oldpeak	Feature	Integer		ST depression induced by exercise relative to rest		no
+slope	Feature	Categorical				no
+ca	Feature	Integer		number of major vessels (0-3) colored by flourosopy		yes
+thal	Feature	Categorical				yes
+num	Target	Integer		diagnosis of heart disease		no
+____________________________________________________________________________
+Hepatitis:
+
+Variable Name	Role	Type	Description	Units	Missing Values
+Class	Target	Categorical			no
+Age	Feature	Integer			no
+Sex	Feature	Categorical			no
+Steroid	Feature	Categorical			yes
+Antivirals	Feature	Categorical			no
+Fatigue	Feature	Categorical			yes
+Malaise	Feature	Categorical			yes
+Anorexia	Feature	Categorical			yes
+Liver Big	Feature	Categorical			yes
+Liver Firm	Feature	Categorical			yes
+
+____________________________________________________________________________
+mammographic mass:
+
+1. BI-RADS assessment: 1 to 5 (ordinal, non-predictive!)  
+2. Age: patient's age in years (integer)
+3. Shape: mass shape: round=1 oval=2 lobular=3 irregular=4 (nominal)
+4. Margin: mass margin: circumscribed=1 microlobulated=2 obscured=3 ill-defined=4 spiculated=5 (nominal)
+5. Density: mass density high=1 iso=2 low=3 fat-containing=4 (ordinal)
+6. Severity: benign=0 or malignant=1 (binominal, goal field!)
+
+____________________________________________________________________________
+openml diabetes:
+
+Number of times pregnant
+Plasma glucose concentration a 2 hours in an oral glucose tolerance test
+Diastolic blood pressure (mm Hg)
+Triceps skin fold thickness (mm)
+2-Hour serum insulin (mu U/ml)
+Body mass index (weight in kg/(height in m)^2)
+Diabetes pedigree function
+Age (years)
+Class variable (0 or 1)
+
+____________________________________________________________________________
+rice:
+
+1.) Area: Returns  the  number  of  pixels  within  the boundaries of the rice grain.
+2.) Perimeter: Calculates the circumference by calculating  the  distance  between  pixels around the boundaries of the rice grain.
+3.) Major Axis Length: The longest line that can be drawn on the rice  grain,  i.e.  the  main  axis  distance, gives.
+4.) Minor Axis Length: The shortest line that can be drawn on the rice  grain,  i.e.  the  small  axis  distance, gives.
+5.) Eccentricity: It measures how round the ellipse, which has  the  same  moments  as  the  rice  grain, is.
+6.) Convex Area: Returns  the  pixel  count  of  the  smallest convex shell of the region formed by the rice grain.
+7.) Extent: Returns the ratio of the regionformed by the rice grain to the bounding box pixels.
+8.) Class: Cammeo and Osmancik rices
+____________________________________________________________________________
+yeast:
+
+Variable Name	Role	Type	Description	Units	Missing Values
+Sequence_Name	ID	Categorical	Accession number for the SWISS-PROT database		no
+mcg	Feature	Continuous	McGeoch's method for signal sequence recognition.		no
+gvh	Feature	Continuous	von Heijne's method for signal sequence recognition.		no
+alm	Feature	Continuous	Score of the ALOM membrane spanning region prediction program.		no
+mit	Feature	Continuous	Score of discriminant analysis of the amino acid content of the N-terminal region (20 residues long) of mitochondrial and non-mitochondrial proteins.		no
+erl	Feature	Continuous	Presence of HDEL substring (thought to act as a signal for retention in the endoplasmic reticulum lumen). Binary attribute.		no
+pox	Feature	Continuous	Peroxisomal targeting signal in the C-terminus.		no
+vac	Feature	Continuous	Score of discriminant analysis of the amino acid content of vacuolar and extracellular proteins.		no
+nuc	Feature	Continuous	Score of discriminant analysis of nuclear localization signals of nuclear and non-nuclear proteins.		no
+localization_site	Target	Categorical			no

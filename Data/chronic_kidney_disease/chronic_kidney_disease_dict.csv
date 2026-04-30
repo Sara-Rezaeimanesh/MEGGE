@@ -1,0 +1,18 @@
+name,f_nl,actual_value,target
+bp,blood pressure in mm/Hg,,F
+bgr,blood glucose random in mgs/dl,,F
+bu,blood urea in mgs/dl,,F
+sc,serum creatinine in mgs/dl,,F
+sod,sodium in mEq/L,,F
+hemo,hemoglobin in gms,,F
+pcv,packed cell volume,,F
+rbcc,red blood cell count in millions/cmm,,F
+sg_1.01,specific gravity being 1.010,1.010,F
+sg_1.015,specific gravity being 1.015,1.015,F
+sg_1.025,specific gravity being 1.025,1.025,F
+al_0,albumin level being 0,0,F
+htn_yes,person having hypertension,yes,F
+dm_yes,person having diabetes mellitus,yes,F
+appet_good,appetite being good,good,F
+class_ckd,having chronic kidney disease,ckd,T
+class_notckd,not having chronic kidney disease,notckd,F

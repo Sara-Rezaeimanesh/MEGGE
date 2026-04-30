@@ -1,0 +1,10 @@
+name,f_nl,actual_value,target
+Area,number of pixels within rice grain boundaries,,F
+Perimeter,circumference distance of rice grain,,F
+Major_Axis_Length,longest line length on rice grain,,F
+Minor_Axis_Length,shortest line length on rice grain,,F
+Eccentricity,eccentricity measure of roundness,,F
+Convex_Area,pixel count of smallest convex shell,,F
+Extent,ratio of region to bounding box pixels,,F
+Class_Cammeo,rice class being Cammeo,Cammeo,T
+Class_Osmancik,rice class being Osmancik,Osmancik,T

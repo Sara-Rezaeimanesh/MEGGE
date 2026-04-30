@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+age,age in years,,F
+balance,average yearly balance in euros,,F
+duration,last contact duration in seconds,,F
+campaign,number of contacts performed during this campaign,,F
+pdays,number of days since last contact from previous campaign,,F
+previous,number of contacts before this campaign,,F
+job_management,job being management,management,F
+job_technician,job being technician,technician,F
+education_secondary,education being secondary,secondary,F
+education_tertiary,education being tertiary,tertiary,F
+housing_yes,having housing loan,yes,F
+loan_yes,having personal loan,yes,F
+contact_cellular,contact type being cellular,cellular,F
+poutcome_failure,previous campaign outcome being failure,failure,F
+poutcome_success,previous campaign outcome being success,success,F
+y_yes,client subscribing to term deposit,yes,T

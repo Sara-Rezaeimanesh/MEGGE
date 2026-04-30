@@ -1,0 +1,16 @@
+name,f_nl,actual_value,target
+RI,refractive index,,F
+Na,sodium weight percent in oxide,,F
+Mg,magnesium weight percent in oxide,,F
+Al,aluminum weight percent in oxide,,F
+Si,silicon weight percent in oxide,,F
+K,potassium weight percent in oxide,,F
+Ca,calcium weight percent in oxide,,F
+Ba,barium weight percent in oxide,,F
+Fe,iron weight percent in oxide,,F
+Type_of_glass_1,glass type being building windows float processed,1,T
+Type_of_glass_2,glass type being building windows non-float processed,2,T
+Type_of_glass_3,glass type being vehicle windows float processed,3,T
+Type_of_glass_5,glass type being containers,5,T
+Type_of_glass_6,glass type being tableware,6,T
+Type_of_glass_7,glass type being headlamps,7,T

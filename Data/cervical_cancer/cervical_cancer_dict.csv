@@ -1,0 +1,17 @@
+name,f_nl,actual_value,target
+Age,age in years,,F
+Number of sexual partners,number of sexual partners,,F
+First sexual intercourse,age at first sexual intercourse,,F
+Num of pregnancies,number of pregnancies,,F
+Smokes (years),years of smoking,,F
+Smokes (packs/year),packs per year smoked,,F
+Hormonal Contraceptives,person using hormonal contraceptives,1.0,F
+Hormonal Contraceptives (years),years using hormonal contraceptives,,F
+IUD,person using IUD,1.0,F
+IUD (years),years using IUD,,F
+Dx:CIN,person having CIN diagnosis,1.0,F
+Dx,person having diagnosis,1.0,F
+Hinselmann,Hinselmann test being positive,1.0,F
+Schiller,Schiller test being positive,1.0,F
+Citology,citology test being positive,1.0,F
+Biopsy,biopsy being positive,1.0,T
