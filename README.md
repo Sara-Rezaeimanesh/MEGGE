@@ -141,63 +141,7 @@ done
 | `create_ood_splits.py` | Creates OOD train/test splits |
 | `LLM-GP.py` | Main LLM-guided GP training script |
 | `measure_agreement.py` | Measures agreement between GP and LLM predictions |
-| `ood_performance_summary.csv` | Summary of all results |
-
-## Example Workflow
-
-Complete workflow for running experiments:
-
-```bash
-# 1. Activate environment
-source deap-env/bin/activate
-
-# 2. Create OOD splits for all datasets
-python3 create_ood_splits.py
-
-# 3. Run LLM-GP on specific dataset with OOD split
-python3 LLM-GP.py adult --use-llm --ood
-
-# 4. Visualize results
-python3 plot_formula_vs_data.py
-python3 plot_formula_vs_split_feature.py
-
-# 5. Check results
-cat ood_performance_summary.csv
-ls -la formula_vs_data_plots/
-```
-
-## Interpreting Results
-
-### Good Formula Example: `openml_diabetes`
-- **Formula:** `mul(plas, -0.0970277172177405)`
-- **Cohen's d:** 1.1068 (excellent class separation)
-- **Interpretation:** Formula successfully separates diabetic vs non-diabetic patients by scaling plasma glucose levels
-
-### Poor Formula Example: `adult`
-- **Formula:** `cos(hours_per_week)`
-- **Cohen's d:** 0.0736 (very poor separation)
-- **Interpretation:** Formula does not separate income classes effectively
-
-## Troubleshooting
-
-### Missing Data Files
-If you get "File not found" errors, ensure:
-- Data files exist in `Data/<dataset>/` directory
-- Files are named correctly (e.g., `adult_prep.csv`, not `adult.csv`)
-
-### Import Errors
-```bash
-# Make sure virtual environment is activated
-source deap-env/bin/activate
-
-# Install missing packages
-pip install deap scikit-learn pandas numpy matplotlib scipy
-```
-
-### Memory Issues
-If you run out of memory with large datasets:
-- Reduce population size in GP settings
-- Process datasets individually instead of batch processing
+| `ood_performance_summary.csv` | Summary of all results 
 
 ## Notes
 
