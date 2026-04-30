@@ -1,0 +1,28 @@
+================================================================================
+MEASURING AGREEMENT: LLM-GP vs Standard Tournament Selection
+================================================================================
+Dataset: cervical_cancer
+Split: IID
+Tournament size: 10
+================================================================================
+
+Gen   Agreements   Total    Agreement %  Avg Fitness
+------------------------------------------------------------
+/Users/sara/Downloads/Spring-2026/CSE 851/Final Project/deap-env/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+0     26           30       86.7         0.5019
+1     24           30       80.0         0.6376
+2     28           30       93.3         0.6965
+3     26           30       86.7         0.7839
+4     27           30       90.0         0.8540
+5     23           30       76.7         0.7943
+6     29           30       96.7         0.8668
+7     25           30       83.3         0.8567
+8     26           30       86.7         0.8469
+9     25           30       83.3         0.8724
+
+================================================================================
+SUMMARY
+================================================================================
+Overall Agreement: 259/300 (86.3%)
+Results saved to: agreement_cervical_cancer_iid.csv

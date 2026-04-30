@@ -1,0 +1,11 @@
+dataset,P_train,P_OOD,F_CUT,P_OOD_LLM,P_train_LLM,formula
+adult,0.6510795311635394,0.33424533047559435,education_num,0.5930,0.6731,"cos(hours_per_week)"
+breast_cancer_diagnostic,0.9763558201058201,0.6046605876393111,radius3,0.7860,1.0000,"sub(concavity3, texture1)"
+cervical_cancer,0.8732354601919818,0.5499999999999999,Hinselmann,0.9373,0.7083,"add(Age, mul(add(Smokes__packs_year_, IUD), cos(Hormonal_Contraceptives)))"
+chronic_kidney_disease,0.992,0.6666666666666666,rbcc,0.9326,0.9815,"mul(sc, hemo)"
+hepatitis,0.7633333333333333,0.4732142857142857,Alk_Phosphate,0.8080,0.8807,"cos(Bilirubin)"
+mammographic_mass,0.8757022471910112,0.1336363636363636,Shape_3_0,0.6973,0.8265,"Spleen_Palpable_1"
+bank_marketing,0.8463565901566382,0.42141040044685923,duration,0.7646,0.7745,"sub(age, sin(add(job_technician, pdays)))"
+openml_diabetes,0.807037037037037,0.6271428571428571,preg,0.7903,0.8154,"mul(plas, -0.0970277172177405)"
+german_credit,0.7299404761904762,0.5828335832083958,Attribute1_A14,0.6914,0.6613,"sub(Attribute13, Attribute8)"
+hnc,0.5980235042735043,0.4842936197916667,pack_years,0.5206,0.6447,"sub(rt_dur, pack_years)"
